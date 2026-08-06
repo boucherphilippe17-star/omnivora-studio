@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Omnivora Studio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+    color:#111;
+}
+
+
+/* MENU */
+
+header{
+    background:#000;
+    color:white;
+    padding:25px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+
+/* ACCUEIL */
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:
+    linear-gradient(#000000aa,#000000aa),
+    url("https://images.unsplash.com/photo-1558655146-d09347e92766")
+    center/cover;
+}
+
+
+.hero h1{
+    font-size:70px;
+    letter-spacing:5px;
+}
+
+
+.hero p{
+    font-size:22px;
+    margin:25px;
+}
+
+
+.btn{
+    background:white;
+    color:black;
+    padding:15px 40px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+
+/* SERVICES */
+
+section{
+    padding:80px 10%;
+}
+
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+
+.card{
+
+    background:#111;
+    color:white;
+
+    width:300px;
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+
+.card h2{
+    margin-bottom:20px;
+}
+
+
+
+/* CONTACT */
+
+.contact{
+
+    background:black;
+    color:white;
+    text-align:center;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+    background:#111;
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+OMNIVORA STUDIO
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+
+<div class="hero">
+
+<div>
+
+<h1>
+Omnivora Studio
+</h1>
+
+<p>
+Sites web premium & vidéos professionnelles
+</p>
+
+
+<a class="btn" href="#contact">
+Demander un devis
+</a>
+
+
+</div>
+
+</div>
+
+
+
+
+<section id="services">
+
+<h2 class="title">
+Nos Services
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2>💻 Sites Web</h2>
+
+<p>
+Création de sites modernes et élégants pour entreprises.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🎥 Vidéos</h2>
+
+<p>
+Vidéos professionnelles pour Airbnb, commerces et marques.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>✨ Design</h2>
+
+<p>
+Identité visuelle haut de gamme pour votre entreprise.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="contact" id="contact">
+
+<h2 class="title">
+Contact
+</h2>
+
+
+<p>
+Créons ensemble votre image numérique.
+</p>
+
+<br>
+
+
+<a class="btn" href="mailto:contact@omnivorastudio.com">
+Nous contacter
+</a>
+
+
+</section>
+
+
+
+
+<footer>
+
+© 2026 Omnivora Studio
+
+</footer>
+
+
+
+</body>
+
+</html>
